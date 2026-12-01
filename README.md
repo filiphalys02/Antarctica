@@ -12,9 +12,9 @@ The imported data represents the extent of ice as degrees of latitude for all 36
 #
 Due to hardware limitations, iterations were not performed on all rows of data. For visualization purposes, the first and last 500 iterations were exported:
 
-- ![FIRST 500 ITERATIONS](https://github.com/filiphalys02/Antarktyda/blob/main/animation_first_500_iterations.gif)
+![FIRST 500 ITERATIONS](https://github.com/filiphalys02/Antarktyda/blob/main/gif_first500.gif)
 
-- ![LAST 500 ITERATIONS](https://github.com/filiphalys02/Antarktyda/blob/main/animation_last_500_iterations.gif)
+![LAST 500 ITERATIONS](https://github.com/filiphalys02/Antarktyda/blob/main/gif_last500.gif)
 
 
 
